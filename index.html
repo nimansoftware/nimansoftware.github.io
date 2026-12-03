@@ -6,18 +6,25 @@
 <title>Niman Software — Simple, focused productivity tools</title>
 <meta name="description" content="Niman Software builds simple, focused productivity applications for Windows and macOS, including XLTab and Trakisilo." />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
 
+<div class="bg-glow bg-glow-1"></div>
+<div class="bg-glow bg-glow-2"></div>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/">
-      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor" opacity="0.12"/><path d="M10 23V9l12 14V9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 23V9l12 14V9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <span>Niman Software</span>
     </a>
     <nav class="nav">
       <a href="#products">Products</a>
+      <a href="#principles">Principles</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -28,56 +35,106 @@
 
   <section class="hero">
     <div class="wrap">
-      <h1>Simple, focused tools<br />that respect your time.</h1>
-      <p class="lede">Niman Software is an independent software studio building fast,
-      offline-friendly productivity applications for Windows and macOS.</p>
-      <a class="btn" href="#products">See our products</a>
+      <span class="eyebrow">Independent software studio</span>
+      <h1>Simple, focused tools<br />that <span class="grad">respect your time.</span></h1>
+      <p class="lede">Niman Software builds fast, offline-friendly productivity
+      applications for Windows and macOS — software that solves one problem well
+      instead of ten problems poorly.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#products">Explore our products</a>
+        <a class="btn btn-ghost" href="#principles">What we believe</a>
+      </div>
     </div>
   </section>
 
   <section id="products" class="section">
     <div class="wrap">
-      <h2>Products</h2>
+      <div class="section-head">
+        <span class="eyebrow">Products</span>
+        <h2>Two tools, crafted with care</h2>
+      </div>
       <div class="cards">
 
         <a class="card" href="https://xltab.nimansoftware.com/" target="_blank" rel="noopener">
+          <div class="card-icon card-icon-x">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+          </div>
           <h3>XLTab</h3>
           <p class="tagline">Find it before you open it.</p>
-          <p>Search xlsx, xlsm, xls and csv files across whole folders without opening
-          workbook tabs. Preview matches, jump to exact cells, and edit in a fast
-          tabbed interface.</p>
-          <span class="card-link">Visit xltab.nimansoftware.com &rarr;</span>
+          <p class="card-desc">Search xlsx, xlsm, xls and csv files across whole folders
+          without opening workbook tabs. Preview matches, jump to exact cells, and edit
+          in a fast tabbed interface.</p>
+          <span class="card-link">Visit XLTab<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
 
         <a class="card" href="https://trakisilo.nimansoftware.com/" target="_blank" rel="noopener">
+          <div class="card-icon card-icon-t">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="5" height="13" rx="1.5"/></svg>
+          </div>
           <h3>Trakisilo</h3>
           <p class="tagline">Your work, organized offline.</p>
-          <p>An offline-first workspace with kanban boards, a clipboard manager with
-          quick-paste, time tracking with weekly timesheets, journals and documents.
-          No account, no cloud.</p>
-          <span class="card-link">Visit trakisilo.nimansoftware.com &rarr;</span>
+          <p class="card-desc">An offline-first workspace with kanban boards, a clipboard
+          manager with quick-paste, time tracking with weekly timesheets, journals and
+          documents. No account, no cloud.</p>
+          <span class="card-link">Visit Trakisilo<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
 
       </div>
     </div>
   </section>
 
-  <section id="about" class="section section-alt">
-    <div class="wrap narrow">
-      <h2>About</h2>
-      <p>Niman Software is a small independent studio. We believe good tools should be
-      quick, predictable and pleasant to use — software that solves one problem well
-      instead of ten problems poorly.</p>
-      <p>Our applications work offline, keep your data on your machine, and stay out
-      of your way.</p>
+  <section id="principles" class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Principles</span>
+        <h2>How we build</h2>
+      </div>
+      <div class="principles">
+        <div class="principle">
+          <div class="principle-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z"/></svg></div>
+          <h4>Fast by default</h4>
+          <p>Responsiveness is a feature. Our apps stay quick with real-world data,
+          not just in demos.</p>
+        </div>
+        <div class="principle">
+          <div class="principle-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+          <h4>Offline-first</h4>
+          <p>Your data stays on your machine. No accounts, no cloud lock-in,
+          no connection required.</p>
+        </div>
+        <div class="principle">
+          <div class="principle-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg></div>
+          <h4>No clutter</h4>
+          <p>Fewer features, done properly. Every control earns its place
+          or it doesn't ship.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section id="contact" class="section">
+  <section id="about" class="section">
     <div class="wrap narrow">
-      <h2>Contact</h2>
-      <p>For product questions, feedback or business enquiries, write to us at
-      <a href="mailto:nikkikumari@nimansoftware.com">nikkikumari@nimansoftware.com</a>.</p>
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>A small studio with high standards</h2>
+      </div>
+      <p class="body-text">Niman Software is an independent software studio based in India.
+      We believe good tools should be quick, predictable and pleasant to use — and that
+      productivity software should help you finish work, not create more of it.</p>
+      <p class="body-text">Every application we ship works offline, keeps your data on your
+      machine, and stays out of your way.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-alt">
+    <div class="wrap narrow contact-inner">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>Talk to us</h2>
+      </div>
+      <p class="body-text">For product questions, feedback or business enquiries,
+      write to us any time.</p>
+      <a class="btn btn-primary" href="mailto:nikkikumari@nimansoftware.com">nikkikumari@nimansoftware.com</a>
     </div>
   </section>
 
@@ -85,8 +142,16 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <span>&copy; 2026 Niman Software</span>
-    <span>Made in India</span>
+    <div class="footer-brand">
+      <svg class="brand-mark-sm" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 23V9l12 14V9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Niman Software</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://xltab.nimansoftware.com/" target="_blank" rel="noopener">XLTab</a>
+      <a href="https://trakisilo.nimansoftware.com/" target="_blank" rel="noopener">Trakisilo</a>
+      <a href="mailto:nikkikumari@nimansoftware.com">Contact</a>
+    </div>
+    <span class="footer-copy">&copy; 2026 Niman Software &middot; Made in India</span>
   </div>
 </footer>
 
