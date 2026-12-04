@@ -25,9 +25,6 @@
 </head>
 <body>
 
-<div class="bg-glow bg-glow-1"></div>
-<div class="bg-glow bg-glow-2"></div>
-
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/">
@@ -38,7 +35,7 @@
       <a href="#products">Products</a>
       <a href="#principles">Principles</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -46,8 +43,8 @@
 <main>
 
   <section class="hero">
-    <div class="wrap">
-      <span class="eyebrow">Independent software studio</span>
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg>Microsoft Store publisher</span>
       <h1>Simple, focused tools<br />that <span class="grad">respect your time.</span></h1>
       <p class="lede">Niman Software builds fast, offline-friendly productivity
       applications for Windows and macOS — software that solves one problem well
@@ -59,45 +56,93 @@
     </div>
   </section>
 
-  <section id="products" class="section">
+  <section id="products" class="section products-section">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head center">
         <span class="eyebrow">Products</span>
-        <h2>Two tools, crafted with care</h2>
+        <h2>Shipping software, available today</h2>
+        <p class="section-sub">Both products are live on the Microsoft Store — download and try them now.</p>
       </div>
-      <div class="cards">
 
-        <a class="card" href="https://xltab.nimansoftware.com/" target="_blank" rel="noopener">
-          <div class="card-icon card-icon-x">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+      <article class="showcase">
+        <div class="showcase-media">
+          <div class="window-frame">
+            <div class="window-bar"><i></i><i></i><i></i></div>
+            <img src="assets/products/xltab-search.webp" alt="XLTab searching Excel files across folders without opening them" loading="lazy" />
           </div>
-          <h3>XLTab</h3>
-          <p class="tagline">Find it before you open it.</p>
-          <p class="card-desc">Search xlsx, xlsm, xls and csv files across whole folders
+        </div>
+        <div class="showcase-text">
+          <div class="product-head">
+            <div class="product-icon product-icon-x">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+            </div>
+            <div>
+              <h3>XLTab</h3>
+              <p class="product-tag">Find it before you open it.</p>
+            </div>
+          </div>
+          <p class="showcase-desc">Search xlsx, xlsm, xls and csv files across whole folders
           without opening workbook tabs. Preview matches, jump to exact cells, and edit
-          in a fast tabbed interface.</p>
-          <span class="card-link">Visit XLTab<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card" href="https://trakisilo.nimansoftware.com/" target="_blank" rel="noopener">
-          <div class="card-icon card-icon-t">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="5" height="13" rx="1.5"/></svg>
+          in a fast tabbed interface built for real-world workbooks.</p>
+          <ul class="feature-list">
+            <li>Folder-wide search across Excel and CSV files</li>
+            <li>Match preview and jump-to-cell navigation</li>
+            <li>Tabbed editing with formulas and styling intact</li>
+            <li>Workbook diff, comments and embedded images</li>
+          </ul>
+          <div class="showcase-actions">
+            <a class="store-badge" href="https://apps.microsoft.com/detail/9N1TDMMXJTDV" target="_blank" rel="noopener" aria-label="Get XLTab from the Microsoft Store">
+              <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" />
+            </a>
+            <a class="text-link" href="https://xltab.nimansoftware.com/" target="_blank" rel="noopener">Learn more<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
-          <h3>Trakisilo</h3>
-          <p class="tagline">Your work, organized offline.</p>
-          <p class="card-desc">An offline-first workspace with kanban boards, a clipboard
-          manager with quick-paste, time tracking with weekly timesheets, journals and
-          documents. No account, no cloud.</p>
-          <span class="card-link">Visit Trakisilo<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
+        </div>
+      </article>
 
-      </div>
+      <article class="showcase flip">
+        <div class="showcase-media">
+          <div class="window-frame">
+            <div class="window-bar"><i></i><i></i><i></i></div>
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="assets/products/trakisilo-kanban-dark.webp" />
+              <img src="assets/products/trakisilo-kanban-light.webp" alt="Trakisilo kanban board organizing work offline" loading="lazy" />
+            </picture>
+          </div>
+        </div>
+        <div class="showcase-text">
+          <div class="product-head">
+            <div class="product-icon product-icon-t">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="5" height="13" rx="1.5"/></svg>
+            </div>
+            <div>
+              <h3>Trakisilo</h3>
+              <p class="product-tag">Your work, organized offline.</p>
+            </div>
+          </div>
+          <p class="showcase-desc">An offline-first workspace with kanban boards, a clipboard
+          manager with quick-paste, time tracking with weekly timesheets, journals and
+          documents. No account, no cloud — your data never leaves your machine.</p>
+          <ul class="feature-list">
+            <li>Kanban boards with rich task detail</li>
+            <li>Clipboard manager with instant quick-paste</li>
+            <li>Time tracking, weekly timesheets and reports</li>
+            <li>Documents, journals and calendar in one place</li>
+          </ul>
+          <div class="showcase-actions">
+            <a class="store-badge" href="https://apps.microsoft.com/detail/9P67BLH3H7P0" target="_blank" rel="noopener" aria-label="Get Trakisilo from the Microsoft Store">
+              <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" />
+            </a>
+            <a class="text-link" href="https://trakisilo.nimansoftware.com/" target="_blank" rel="noopener">Learn more<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <section id="principles" class="section section-alt">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head center">
         <span class="eyebrow">Principles</span>
         <h2>How we build</h2>
       </div>
@@ -126,7 +171,7 @@
 
   <section id="about" class="section">
     <div class="wrap narrow">
-      <div class="section-head">
+      <div class="section-head center">
         <span class="eyebrow">About</span>
         <h2>A small studio with high standards</h2>
       </div>
@@ -140,7 +185,7 @@
 
   <section id="contact" class="section section-alt">
     <div class="wrap narrow contact-inner">
-      <div class="section-head">
+      <div class="section-head center">
         <span class="eyebrow">Contact</span>
         <h2>Talk to us</h2>
       </div>
@@ -153,17 +198,31 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div class="footer-brand">
-      <svg class="brand-mark-sm" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 23V9l12 14V9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Niman Software</span>
+  <div class="wrap footer-grid">
+    <div class="footer-brand-col">
+      <div class="footer-brand">
+        <svg class="brand-mark-sm" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M10 23V9l12 14V9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Niman Software</span>
+      </div>
+      <p class="footer-desc">Simple, focused productivity tools for Windows and macOS.</p>
     </div>
-    <div class="footer-links">
+    <div class="footer-col">
+      <h5>Products</h5>
       <a href="https://xltab.nimansoftware.com/" target="_blank" rel="noopener">XLTab</a>
       <a href="https://trakisilo.nimansoftware.com/" target="_blank" rel="noopener">Trakisilo</a>
-      <a href="mailto:nikkikumari@nimansoftware.com">Contact</a>
     </div>
-    <span class="footer-copy">&copy; 2026 Niman Software &middot; Made in India</span>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="#about">About</a>
+      <a href="#principles">Principles</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <a href="mailto:nikkikumari@nimansoftware.com">nikkikumari@nimansoftware.com</a>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 Niman Software &middot; Hosur, India</span>
   </div>
 </footer>
 
