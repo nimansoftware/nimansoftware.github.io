@@ -1,0 +1,11 @@
+{
+  "name": "nimansoftware-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare-deploy": "node prepare-deploy.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}
